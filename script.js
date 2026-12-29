@@ -314,12 +314,16 @@ document.addEventListener('DOMContentLoaded', () => {
     refreshLegendPrices();
 
   // ---------- Map Setup ----------
-  const map = L.map('map', { zoomControl:false, attributionControl:true }).setView([28.74, 77.18], 11.4);
+  const map = L.map('map', { zoomControl:false, attributionControl:true, minZoom:10, maxZoom:17 }).setView([28.74, 77.18], 11.4);
   L.control.zoom({ position:'bottomright' }).addTo(map);
 
-  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-    maxZoom:17, minZoom:10, updateWhenZooming:false, keepBuffer:2
+  L.maplibreGL({
+    style: 'https://tiles.openfreemap.org/styles/liberty',
+    pane: 'tilePane',
+    interactive: false,
+    attributionControl: {
+      customAttribution: '&copy; <a href="https://openfreemap.org">OpenFreeMap</a> &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+    }
   }).addTo(map);
 
   const NORTH_DELHI_ZONE = [

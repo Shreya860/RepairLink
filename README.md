@@ -36,7 +36,7 @@
 - 📈 **Advanced Admin Analytics:** Comprehensive admin panel with real-time charts displaying revenue streams, page visit metrics, active orders, and service distributions.
 
 ### 🛠️ **Core Platform Features**
-- 🗺️ **Geo-Fenced Discovery:** Utilizes Leaflet JS & OpenStreetMap tiles with an **Inverted Polygon Mask** to highlight the active service area (North Delhi), dimming out unserviceable regions.
+- 🗺️ **Geo-Fenced Discovery:** Utilizes Leaflet JS & OpenFreeMap vector tiles (via MapLibre GL Leaflet) with an **Inverted Polygon Mask** to highlight the active service area (North Delhi), dimming out unserviceable regions.
 - 👥 **Dedicated Role Portals:** 
   - **User Dashboard (`UserDashboard.html`)**: Track active repairs, eco-impact metrics, and manage premium memberships.
   - **Kaarigar Dashboard (`KaarigarDashboard.html`)**: Profile management, service request handling, and business insights.
@@ -71,7 +71,7 @@
 *   **Frontend:** HTML5, CSS3, Vanilla JavaScript (Zero heavy frameworks for maximum performance)
 *   **Backend & Database:** Firebase (Cloud Firestore, Authentication)
 *   **Hosting:** Firebase Hosting
-*   **Mapping:** Leaflet JS with OpenStreetMap tiles
+*   **Mapping:** Leaflet JS with OpenFreeMap vector tiles (MapLibre GL)
 *   **AI Chatbot (External):** Python, Streamlit, LangChain, Groq
 
 ---
