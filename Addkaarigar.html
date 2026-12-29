@@ -262,8 +262,8 @@
   function initAddKaarigarMap() {
     // Centered on North Delhi, same default view as the public map.
     addKMap = L.map('addKaarigarMap').setView([28.74, 77.18], 11.4);
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
-      attribution: '&copy; OpenStreetMap contributors &copy; CARTO',
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
       maxZoom: 17, minZoom: 10
     }).addTo(addKMap);
 
